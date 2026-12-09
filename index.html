@@ -1,0 +1,26 @@
+<!doctype html><html><head><meta charset="utf-8"><title>N1 attribution regression check</title><style>body{font:16px system-ui;margin:45px;background:#101827;color:#e7eef8;max-width:1000px}h1{font-size:28px}table{border-collapse:collapse;width:100%;margin:30px 0}th,td{text-align:left;border-bottom:1px solid #3c4c63;padding:15px}pre{white-space:pre-wrap;background:#19263b;padding:18px;border-radius:8px}p{line-height:1.6}.ok{color:#62e4a6}</style></head><body><h1>DefiLlama · N1 normalized-volume attribution</h1><p>Local regression check · issue #11747 · 9 December 2026</p><table><tr><th></th><th>Before</th><th>After</th></tr><tr><td>Factory key</td><td>o1-exchange</td><td>n1-exchange</td></tr><tr><td>8 December normalized volume</td><td>$1,081,353</td><td>$1,081,353</td></tr><tr><td>8 December active liquidity</td><td>$1,802,252</td><td>$1,802,252</td></tr><tr><td>140-day normalized-volume total</td><td>$363,280,619</td><td>$363,280,619</td></tr></table><p class="ok">PASS · identical metrics on 140 days · 280 metric assertions per run<br>PASS · normal CLI entry point · TypeScript adapter + CLI · build</p><p>Published aggregates from 22 July through 8 December 2026 were replayed through a local HTTP fixture. Internal markets API access and segment-level values remain unverified. The code change updates one factory key.</p><h2>Normal CLI output after the fix</h2><pre>
+&gt; dim@4.2.0 test /Users/masha/Developer/dimension-nov30
+&gt; ts-node --transpile-only cli/testAdapter.ts normalized-volume n1-exchange 2026-12-09
+
+🦙 Running N1-EXCHANGE adapter from normalizedVolume factory 🦙
+---------------------------------------------------
+Start Date:	Tue, 08 Dec 2026 00:00:00 GMT
+End Date:	Wed, 09 Dec 2026 00:00:00 GMT
+---------------------------------------------------
+
+[callStats] dimensions/normalized-volume/n1-exchange (from normalizedVolume): 1 http requests (1 not matching a known rpc, 0 getLogs, 0 indexer requests, 0 logs fetched)
+┌─────────┬─────────────────────────┬───────┬─────────┬──────────────┬──────┐
+│ (index) │ chain                   │ calls │ getLogs │ indexerCalls │ logs │
+├─────────┼─────────────────────────┼───────┼─────────┼──────────────┼──────┤
+│ 0       │ &#x27;_other&#x27;                │ 1     │ 0       │ 0            │ 0    │
+│ 1       │ &#x27;host: 127.0.0.1:61285&#x27; │ 1     │ 0       │ 0            │ 0    │
+└─────────┴─────────────────────────┴───────┴─────────┴──────────────┴──────┘
+OFF_CHAIN 👇
+Backfill start time: 6/5/2026
+Daily normalized volume: 1.08 M
+Daily active liquidity: 1.80 M
+
+
+
+
+</pre></body></html>

@@ -1,0 +1,4 @@
+
+> dim@4.2.0 build /Users/masha/Developer/dimension-nov30
+> ts-node --transpile-only cli/buildModules.ts
+

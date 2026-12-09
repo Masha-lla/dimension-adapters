@@ -1,0 +1,25 @@
+
+> dim@4.2.0 test /Users/masha/Developer/dimension-nov30
+> ts-node --transpile-only cli/testAdapter.ts normalized-volume o1-exchange 2026-12-09
+
+🦙 Running O1-EXCHANGE adapter from normalizedVolume factory 🦙
+---------------------------------------------------
+Start Date:	Tue, 08 Dec 2026 00:00:00 GMT
+End Date:	Wed, 09 Dec 2026 00:00:00 GMT
+---------------------------------------------------
+
+[callStats] dimensions/normalized-volume/o1-exchange (from normalizedVolume): 1 http requests (1 not matching a known rpc, 0 getLogs, 0 indexer requests, 0 logs fetched)
+┌─────────┬─────────────────────────┬───────┬─────────┬──────────────┬──────┐
+│ (index) │ chain                   │ calls │ getLogs │ indexerCalls │ logs │
+├─────────┼─────────────────────────┼───────┼─────────┼──────────────┼──────┤
+│ 0       │ '_other'                │ 1     │ 0       │ 0            │ 0    │
+│ 1       │ 'host: 127.0.0.1:61301' │ 1     │ 0       │ 0            │ 0    │
+└─────────┴─────────────────────────┴───────┴─────────┴──────────────┴──────┘
+OFF_CHAIN 👇
+Backfill start time: 6/5/2026
+Daily normalized volume: 1.08 M
+Daily active liquidity: 1.80 M
+
+
+
+

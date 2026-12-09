@@ -1,0 +1,705 @@
+{
+  "slug": "n1-exchange",
+  "results": [
+    {
+      "day": 1784678400,
+      "dailyNormalizedVolume": 7447749,
+      "dailyActiveLiquidity": 1531417
+    },
+    {
+      "day": 1784764800,
+      "dailyNormalizedVolume": 7931377,
+      "dailyActiveLiquidity": 1677529
+    },
+    {
+      "day": 1784851200,
+      "dailyNormalizedVolume": 8398502,
+      "dailyActiveLiquidity": 1690740
+    },
+    {
+      "day": 1784937600,
+      "dailyNormalizedVolume": 5728570,
+      "dailyActiveLiquidity": 1450299
+    },
+    {
+      "day": 1785024000,
+      "dailyNormalizedVolume": 5925105,
+      "dailyActiveLiquidity": 1505111
+    },
+    {
+      "day": 1785110400,
+      "dailyNormalizedVolume": 5250539,
+      "dailyActiveLiquidity": 1653775
+    },
+    {
+      "day": 1785196800,
+      "dailyNormalizedVolume": 5088334,
+      "dailyActiveLiquidity": 1652065
+    },
+    {
+      "day": 1785283200,
+      "dailyNormalizedVolume": 3831069,
+      "dailyActiveLiquidity": 1824623
+    },
+    {
+      "day": 1785369600,
+      "dailyNormalizedVolume": 2008585,
+      "dailyActiveLiquidity": 1821224
+    },
+    {
+      "day": 1785456000,
+      "dailyNormalizedVolume": 2267348,
+      "dailyActiveLiquidity": 1820145
+    },
+    {
+      "day": 1785542400,
+      "dailyNormalizedVolume": 1277036,
+      "dailyActiveLiquidity": 1410587
+    },
+    {
+      "day": 1785628800,
+      "dailyNormalizedVolume": 1245132,
+      "dailyActiveLiquidity": 1529543
+    },
+    {
+      "day": 1785715200,
+      "dailyNormalizedVolume": 2066965,
+      "dailyActiveLiquidity": 1714725
+    },
+    {
+      "day": 1785801600,
+      "dailyNormalizedVolume": 1685318,
+      "dailyActiveLiquidity": 1691370
+    },
+    {
+      "day": 1785888000,
+      "dailyNormalizedVolume": 1585910,
+      "dailyActiveLiquidity": 2495203
+    },
+    {
+      "day": 1785974400,
+      "dailyNormalizedVolume": 1429919,
+      "dailyActiveLiquidity": 2344120
+    },
+    {
+      "day": 1786060800,
+      "dailyNormalizedVolume": 1713667,
+      "dailyActiveLiquidity": 2587149
+    },
+    {
+      "day": 1786147200,
+      "dailyNormalizedVolume": 1080388,
+      "dailyActiveLiquidity": 2423467
+    },
+    {
+      "day": 1786233600,
+      "dailyNormalizedVolume": 1248179,
+      "dailyActiveLiquidity": 2353378
+    },
+    {
+      "day": 1786320000,
+      "dailyNormalizedVolume": 1610562,
+      "dailyActiveLiquidity": 2852886
+    },
+    {
+      "day": 1786406400,
+      "dailyNormalizedVolume": 1197017,
+      "dailyActiveLiquidity": 2277240
+    },
+    {
+      "day": 1786492800,
+      "dailyNormalizedVolume": 1735482,
+      "dailyActiveLiquidity": 2305126
+    },
+    {
+      "day": 1786579200,
+      "dailyNormalizedVolume": 2299017,
+      "dailyActiveLiquidity": 2657621
+    },
+    {
+      "day": 1786665600,
+      "dailyNormalizedVolume": 1443828,
+      "dailyActiveLiquidity": 2531578
+    },
+    {
+      "day": 1786752000,
+      "dailyNormalizedVolume": 855438,
+      "dailyActiveLiquidity": 2584791
+    },
+    {
+      "day": 1786838400,
+      "dailyNormalizedVolume": 1467136,
+      "dailyActiveLiquidity": 2484230
+    },
+    {
+      "day": 1786924800,
+      "dailyNormalizedVolume": 2221634,
+      "dailyActiveLiquidity": 2068438
+    },
+    {
+      "day": 1787011200,
+      "dailyNormalizedVolume": 2526461,
+      "dailyActiveLiquidity": 2225390
+    },
+    {
+      "day": 1787097600,
+      "dailyNormalizedVolume": 7074913,
+      "dailyActiveLiquidity": 2591443
+    },
+    {
+      "day": 1787184000,
+      "dailyNormalizedVolume": 4697963,
+      "dailyActiveLiquidity": 1758799
+    },
+    {
+      "day": 1787270400,
+      "dailyNormalizedVolume": 8825913,
+      "dailyActiveLiquidity": 2011699
+    },
+    {
+      "day": 1787356800,
+      "dailyNormalizedVolume": 4499945,
+      "dailyActiveLiquidity": 2057527
+    },
+    {
+      "day": 1787443200,
+      "dailyNormalizedVolume": 4005744,
+      "dailyActiveLiquidity": 2369181
+    },
+    {
+      "day": 1787529600,
+      "dailyNormalizedVolume": 3653495,
+      "dailyActiveLiquidity": 2852477
+    },
+    {
+      "day": 1787616000,
+      "dailyNormalizedVolume": 3270151,
+      "dailyActiveLiquidity": 3041443
+    },
+    {
+      "day": 1787702400,
+      "dailyNormalizedVolume": 3282248,
+      "dailyActiveLiquidity": 3142486
+    },
+    {
+      "day": 1787788800,
+      "dailyNormalizedVolume": 2856598,
+      "dailyActiveLiquidity": 3189849
+    },
+    {
+      "day": 1787875200,
+      "dailyNormalizedVolume": 3270419,
+      "dailyActiveLiquidity": 2766807
+    },
+    {
+      "day": 1787961600,
+      "dailyNormalizedVolume": 1510325,
+      "dailyActiveLiquidity": 2722422
+    },
+    {
+      "day": 1788048000,
+      "dailyNormalizedVolume": 1879766,
+      "dailyActiveLiquidity": 2471920
+    },
+    {
+      "day": 1788134400,
+      "dailyNormalizedVolume": 2048087,
+      "dailyActiveLiquidity": 2680950
+    },
+    {
+      "day": 1788220800,
+      "dailyNormalizedVolume": 2357235,
+      "dailyActiveLiquidity": 1693043
+    },
+    {
+      "day": 1788307200,
+      "dailyNormalizedVolume": 2262822,
+      "dailyActiveLiquidity": 2621563
+    },
+    {
+      "day": 1788393600,
+      "dailyNormalizedVolume": 3285913,
+      "dailyActiveLiquidity": 2646145
+    },
+    {
+      "day": 1788480000,
+      "dailyNormalizedVolume": 3240443,
+      "dailyActiveLiquidity": 1003964
+    },
+    {
+      "day": 1788566400,
+      "dailyNormalizedVolume": 1732600,
+      "dailyActiveLiquidity": 2621655
+    },
+    {
+      "day": 1788652800,
+      "dailyNormalizedVolume": 2386630,
+      "dailyActiveLiquidity": 2821514
+    },
+    {
+      "day": 1788739200,
+      "dailyNormalizedVolume": 2416629,
+      "dailyActiveLiquidity": 2727016
+    },
+    {
+      "day": 1788825600,
+      "dailyNormalizedVolume": 2790806,
+      "dailyActiveLiquidity": 2744135
+    },
+    {
+      "day": 1788912000,
+      "dailyNormalizedVolume": 3382157,
+      "dailyActiveLiquidity": 2593631
+    },
+    {
+      "day": 1788998400,
+      "dailyNormalizedVolume": 3570211,
+      "dailyActiveLiquidity": 2713667
+    },
+    {
+      "day": 1789084800,
+      "dailyNormalizedVolume": 4203882,
+      "dailyActiveLiquidity": 2591873
+    },
+    {
+      "day": 1789171200,
+      "dailyNormalizedVolume": 2299238,
+      "dailyActiveLiquidity": 2575385
+    },
+    {
+      "day": 1789257600,
+      "dailyNormalizedVolume": 2643161,
+      "dailyActiveLiquidity": 2266336
+    },
+    {
+      "day": 1789344000,
+      "dailyNormalizedVolume": 3305170,
+      "dailyActiveLiquidity": 2148208
+    },
+    {
+      "day": 1789430400,
+      "dailyNormalizedVolume": 3444141,
+      "dailyActiveLiquidity": 2372287
+    },
+    {
+      "day": 1789516800,
+      "dailyNormalizedVolume": 3766101,
+      "dailyActiveLiquidity": 2553585
+    },
+    {
+      "day": 1789603200,
+      "dailyNormalizedVolume": 3829258,
+      "dailyActiveLiquidity": 2513009
+    },
+    {
+      "day": 1789689600,
+      "dailyNormalizedVolume": 3960838,
+      "dailyActiveLiquidity": 2552693
+    },
+    {
+      "day": 1789776000,
+      "dailyNormalizedVolume": 1840487,
+      "dailyActiveLiquidity": 2556277
+    },
+    {
+      "day": 1789862400,
+      "dailyNormalizedVolume": 2088209,
+      "dailyActiveLiquidity": 2491468
+    },
+    {
+      "day": 1789948800,
+      "dailyNormalizedVolume": 4235758,
+      "dailyActiveLiquidity": 2819532
+    },
+    {
+      "day": 1790035200,
+      "dailyNormalizedVolume": 2627284,
+      "dailyActiveLiquidity": 2411704
+    },
+    {
+      "day": 1790121600,
+      "dailyNormalizedVolume": 3907886,
+      "dailyActiveLiquidity": 2404257
+    },
+    {
+      "day": 1790208000,
+      "dailyNormalizedVolume": 3877987,
+      "dailyActiveLiquidity": 2360842
+    },
+    {
+      "day": 1790294400,
+      "dailyNormalizedVolume": 3052689,
+      "dailyActiveLiquidity": 2260476
+    },
+    {
+      "day": 1790380800,
+      "dailyNormalizedVolume": 2438023,
+      "dailyActiveLiquidity": 2266066
+    },
+    {
+      "day": 1790467200,
+      "dailyNormalizedVolume": 3316822,
+      "dailyActiveLiquidity": 2287191
+    },
+    {
+      "day": 1790553600,
+      "dailyNormalizedVolume": 6163030,
+      "dailyActiveLiquidity": 2446704
+    },
+    {
+      "day": 1790640000,
+      "dailyNormalizedVolume": 2518958,
+      "dailyActiveLiquidity": 2366519
+    },
+    {
+      "day": 1790726400,
+      "dailyNormalizedVolume": 3533289,
+      "dailyActiveLiquidity": 2482639
+    },
+    {
+      "day": 1790812800,
+      "dailyNormalizedVolume": 2748125,
+      "dailyActiveLiquidity": 2217372
+    },
+    {
+      "day": 1790899200,
+      "dailyNormalizedVolume": 2430127,
+      "dailyActiveLiquidity": 2377685
+    },
+    {
+      "day": 1790985600,
+      "dailyNormalizedVolume": 1371749,
+      "dailyActiveLiquidity": 2360592
+    },
+    {
+      "day": 1791072000,
+      "dailyNormalizedVolume": 2210553,
+      "dailyActiveLiquidity": 2370271
+    },
+    {
+      "day": 1791158400,
+      "dailyNormalizedVolume": 2317266,
+      "dailyActiveLiquidity": 2363463
+    },
+    {
+      "day": 1791244800,
+      "dailyNormalizedVolume": 1699692,
+      "dailyActiveLiquidity": 2144919
+    },
+    {
+      "day": 1791331200,
+      "dailyNormalizedVolume": 2362685,
+      "dailyActiveLiquidity": 2383137
+    },
+    {
+      "day": 1791417600,
+      "dailyNormalizedVolume": 2601022,
+      "dailyActiveLiquidity": 2191104
+    },
+    {
+      "day": 1791504000,
+      "dailyNormalizedVolume": 1424932,
+      "dailyActiveLiquidity": 2037141
+    },
+    {
+      "day": 1791590400,
+      "dailyNormalizedVolume": 1111814,
+      "dailyActiveLiquidity": 1997485
+    },
+    {
+      "day": 1791676800,
+      "dailyNormalizedVolume": 1713373,
+      "dailyActiveLiquidity": 2302933
+    },
+    {
+      "day": 1791763200,
+      "dailyNormalizedVolume": 2133144,
+      "dailyActiveLiquidity": 1062013
+    },
+    {
+      "day": 1791849600,
+      "dailyNormalizedVolume": 1954655,
+      "dailyActiveLiquidity": 2630789
+    },
+    {
+      "day": 1791936000,
+      "dailyNormalizedVolume": 2693625,
+      "dailyActiveLiquidity": 2605453
+    },
+    {
+      "day": 1792022400,
+      "dailyNormalizedVolume": 2628895,
+      "dailyActiveLiquidity": 2422345
+    },
+    {
+      "day": 1792108800,
+      "dailyNormalizedVolume": 2559338,
+      "dailyActiveLiquidity": 2333826
+    },
+    {
+      "day": 1792195200,
+      "dailyNormalizedVolume": 1090713,
+      "dailyActiveLiquidity": 2496764
+    },
+    {
+      "day": 1792281600,
+      "dailyNormalizedVolume": 1763629,
+      "dailyActiveLiquidity": 2349248
+    },
+    {
+      "day": 1792368000,
+      "dailyNormalizedVolume": 2200258,
+      "dailyActiveLiquidity": 2489380
+    },
+    {
+      "day": 1792454400,
+      "dailyNormalizedVolume": 2168777,
+      "dailyActiveLiquidity": 2494194
+    },
+    {
+      "day": 1792540800,
+      "dailyNormalizedVolume": 2744847,
+      "dailyActiveLiquidity": 2319203
+    },
+    {
+      "day": 1792627200,
+      "dailyNormalizedVolume": 1901162,
+      "dailyActiveLiquidity": 2345012
+    },
+    {
+      "day": 1792713600,
+      "dailyNormalizedVolume": 2322731,
+      "dailyActiveLiquidity": 2283245
+    },
+    {
+      "day": 1792800000,
+      "dailyNormalizedVolume": 2259506,
+      "dailyActiveLiquidity": 2015977
+    },
+    {
+      "day": 1792886400,
+      "dailyNormalizedVolume": 1469198,
+      "dailyActiveLiquidity": 2230083
+    },
+    {
+      "day": 1792972800,
+      "dailyNormalizedVolume": 1484090,
+      "dailyActiveLiquidity": 2321809
+    },
+    {
+      "day": 1793059200,
+      "dailyNormalizedVolume": 1285476,
+      "dailyActiveLiquidity": 2307838
+    },
+    {
+      "day": 1793145600,
+      "dailyNormalizedVolume": 1859341,
+      "dailyActiveLiquidity": 2204368
+    },
+    {
+      "day": 1793232000,
+      "dailyNormalizedVolume": 3371710,
+      "dailyActiveLiquidity": 2466130
+    },
+    {
+      "day": 1793318400,
+      "dailyNormalizedVolume": 2426622,
+      "dailyActiveLiquidity": 2381977
+    },
+    {
+      "day": 1793404800,
+      "dailyNormalizedVolume": 1553894,
+      "dailyActiveLiquidity": 2472139
+    },
+    {
+      "day": 1793491200,
+      "dailyNormalizedVolume": 1430344,
+      "dailyActiveLiquidity": 2467611
+    },
+    {
+      "day": 1793577600,
+      "dailyNormalizedVolume": 3635682,
+      "dailyActiveLiquidity": 2122532
+    },
+    {
+      "day": 1793664000,
+      "dailyNormalizedVolume": 2456583,
+      "dailyActiveLiquidity": 2177051
+    },
+    {
+      "day": 1793750400,
+      "dailyNormalizedVolume": 2485720,
+      "dailyActiveLiquidity": 2462459
+    },
+    {
+      "day": 1793836800,
+      "dailyNormalizedVolume": 2634265,
+      "dailyActiveLiquidity": 2313791
+    },
+    {
+      "day": 1793923200,
+      "dailyNormalizedVolume": 2092836,
+      "dailyActiveLiquidity": 2328964
+    },
+    {
+      "day": 1794009600,
+      "dailyNormalizedVolume": 1763276,
+      "dailyActiveLiquidity": 969311
+    },
+    {
+      "day": 1794096000,
+      "dailyNormalizedVolume": 2172431,
+      "dailyActiveLiquidity": 2377249
+    },
+    {
+      "day": 1794182400,
+      "dailyNormalizedVolume": 3821976,
+      "dailyActiveLiquidity": 2356475
+    },
+    {
+      "day": 1794268800,
+      "dailyNormalizedVolume": 1697692,
+      "dailyActiveLiquidity": 2267204
+    },
+    {
+      "day": 1794355200,
+      "dailyNormalizedVolume": 2378867,
+      "dailyActiveLiquidity": 2194546
+    },
+    {
+      "day": 1794441600,
+      "dailyNormalizedVolume": 2377697,
+      "dailyActiveLiquidity": 1889170
+    },
+    {
+      "day": 1794528000,
+      "dailyNormalizedVolume": 2732204,
+      "dailyActiveLiquidity": 2135595
+    },
+    {
+      "day": 1794614400,
+      "dailyNormalizedVolume": 2725775,
+      "dailyActiveLiquidity": 2214642
+    },
+    {
+      "day": 1794700800,
+      "dailyNormalizedVolume": 2565460,
+      "dailyActiveLiquidity": 2085935
+    },
+    {
+      "day": 1794787200,
+      "dailyNormalizedVolume": 2303836,
+      "dailyActiveLiquidity": 2086409
+    },
+    {
+      "day": 1794873600,
+      "dailyNormalizedVolume": 1436548,
+      "dailyActiveLiquidity": 2097875
+    },
+    {
+      "day": 1794960000,
+      "dailyNormalizedVolume": 1446497,
+      "dailyActiveLiquidity": 2013232
+    },
+    {
+      "day": 1795046400,
+      "dailyNormalizedVolume": 1299109,
+      "dailyActiveLiquidity": 2314213
+    },
+    {
+      "day": 1795132800,
+      "dailyNormalizedVolume": 1960856,
+      "dailyActiveLiquidity": 2368643
+    },
+    {
+      "day": 1795219200,
+      "dailyNormalizedVolume": 2614626,
+      "dailyActiveLiquidity": 2039782
+    },
+    {
+      "day": 1795305600,
+      "dailyNormalizedVolume": 1064424,
+      "dailyActiveLiquidity": 2118611
+    },
+    {
+      "day": 1795392000,
+      "dailyNormalizedVolume": 1687113,
+      "dailyActiveLiquidity": 2061084
+    },
+    {
+      "day": 1795478400,
+      "dailyNormalizedVolume": 916036,
+      "dailyActiveLiquidity": 1930384
+    },
+    {
+      "day": 1795564800,
+      "dailyNormalizedVolume": 1238484,
+      "dailyActiveLiquidity": 1810105
+    },
+    {
+      "day": 1795651200,
+      "dailyNormalizedVolume": 775432,
+      "dailyActiveLiquidity": 2056180
+    },
+    {
+      "day": 1795737600,
+      "dailyNormalizedVolume": 985643,
+      "dailyActiveLiquidity": 2039021
+    },
+    {
+      "day": 1795824000,
+      "dailyNormalizedVolume": 980790,
+      "dailyActiveLiquidity": 2001078
+    },
+    {
+      "day": 1795910400,
+      "dailyNormalizedVolume": 1351086,
+      "dailyActiveLiquidity": 1957408
+    },
+    {
+      "day": 1795996800,
+      "dailyNormalizedVolume": 1162545,
+      "dailyActiveLiquidity": 1966872
+    },
+    {
+      "day": 1796083200,
+      "dailyNormalizedVolume": 1103278,
+      "dailyActiveLiquidity": 1916878
+    },
+    {
+      "day": 1796169600,
+      "dailyNormalizedVolume": 1385479,
+      "dailyActiveLiquidity": 1908573
+    },
+    {
+      "day": 1796256000,
+      "dailyNormalizedVolume": 2840791,
+      "dailyActiveLiquidity": 279826
+    },
+    {
+      "day": 1796342400,
+      "dailyNormalizedVolume": 1904045,
+      "dailyActiveLiquidity": 1878577
+    },
+    {
+      "day": 1796428800,
+      "dailyNormalizedVolume": 2263810,
+      "dailyActiveLiquidity": 1905447
+    },
+    {
+      "day": 1796515200,
+      "dailyNormalizedVolume": 1091400,
+      "dailyActiveLiquidity": 1912970
+    },
+    {
+      "day": 1796601600,
+      "dailyNormalizedVolume": 1634190,
+      "dailyActiveLiquidity": 1898708
+    },
+    {
+      "day": 1796688000,
+      "dailyNormalizedVolume": 1081353,
+      "dailyActiveLiquidity": 1802252
+    }
+  ]
+}

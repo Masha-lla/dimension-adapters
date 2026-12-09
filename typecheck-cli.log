@@ -1,0 +1,4 @@
+
+> dim@4.2.0 ts-check-cli /Users/masha/Developer/dimension-nov30
+> tsc --project tsconfig.cli.json
+

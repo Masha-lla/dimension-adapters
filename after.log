@@ -1,0 +1,17 @@
+{
+  "phase": "after",
+  "slug": "n1-exchange",
+  "days": 140,
+  "firstDay": "2026-07-22",
+  "lastDay": "2026-12-08",
+  "totalNormalizedVolume": 363280619,
+  "latest": {
+    "day": 1796688000,
+    "dailyNormalizedVolume": 1081353,
+    "dailyActiveLiquidity": 1802252
+  },
+  "factoryResolution": "PASS",
+  "metricAssertions": 280
+}
+Normal CLI entry point passed for 2026-12-08 UTC.
+Source is a local replay of published aggregate metrics. Internal markets API and segment-level data remain unverified.
