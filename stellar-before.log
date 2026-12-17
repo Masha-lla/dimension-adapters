@@ -1,0 +1,30 @@
+Replaying captured public Upshift Stellar metadata, 17 December 2026.
+🦙 Running UPSHIFT adapter 🦙
+---------------------------------------------------
+🦙 Running only these chains: stellar
+
+Start Date:	Wed, 16 Dec 2026 00:00:00 GMT
+End Date:	Thu, 17 Dec 2026 00:00:00 GMT
+---------------------------------------------------
+
+STELLAR 👇
+Backfill start time: 18/5/2026
+Daily fees: 36.95 k
+Daily revenue: 486.00
+Daily protocol revenue: 486.00
+Daily supply side revenue: 36.47 k
+End timestamp: 1797465599 (2026-12-16T23:59:59.000Z)
+
+
+
+
+FEES BREAKDOWN 👇
+
+label                      | Daily fees | Daily supply side revenue | Daily revenue
+---                        | ---        | ---                       | ---          
+Assets Yields              | 36954      |                           |              
+Assets Yields To Suppliers |            | 36467                     |              
+Performance Fees           |            |                           | 486          
+
+
+

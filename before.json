@@ -1,0 +1,40 @@
+[
+  {
+    "case": "two healthy vaults",
+    "result": {
+      "dailyFees": 200,
+      "dailyRevenue": 20.000000000000007,
+      "dailySupplySideRevenue": 180
+    }
+  },
+  {
+    "case": "1 failed vault(s)",
+    "result": {
+      "dailyFees": 100,
+      "dailyRevenue": 10.000000000000004,
+      "dailySupplySideRevenue": 90
+    },
+    "outcome": "incorrect partial/zero result returned"
+  },
+  {
+    "case": "2 failed vault(s)",
+    "result": {
+      "dailyFees": 0,
+      "dailyRevenue": 0,
+      "dailySupplySideRevenue": 0
+    },
+    "outcome": "incorrect partial/zero result returned"
+  },
+  {
+    "case": "successful retry",
+    "result": {
+      "dailyFees": 200,
+      "dailyRevenue": 20.000000000000007,
+      "dailySupplySideRevenue": 180
+    }
+  },
+  {
+    "case": "vaults from other chains excluded",
+    "outcome": "PASS"
+  }
+]

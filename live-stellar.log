@@ -1,0 +1,40 @@
+
+> dim@4.2.0 test /Users/masha/Developer/dimension-nov30
+> ts-node --transpile-only cli/testAdapter.ts fees upshift 2026-12-17 stellar
+
+🦙 Running UPSHIFT adapter 🦙
+---------------------------------------------------
+🦙 Running only these chains: stellar
+
+Start Date:	Wed, 16 Dec 2026 00:00:00 GMT
+End Date:	Thu, 17 Dec 2026 00:00:00 GMT
+---------------------------------------------------
+
+[callStats] dimensions/upshift: 1 http requests (1 not matching a known rpc, 0 getLogs, 0 indexer requests, 0 logs fetched)
+┌─────────┬─────────────────────────────┬───────┬─────────┬──────────────┬──────┐
+│ (index) │ chain                       │ calls │ getLogs │ indexerCalls │ logs │
+├─────────┼─────────────────────────────┼───────┼─────────┼──────────────┼──────┤
+│ 0       │ '_other'                    │ 1     │ 0       │ 0            │ 0    │
+│ 1       │ 'host: api.upshift.finance' │ 1     │ 0       │ 0            │ 0    │
+└─────────┴─────────────────────────────┴───────┴─────────┴──────────────┴──────┘
+STELLAR 👇
+Backfill start time: 18/5/2026
+Daily fees: 36.95 k
+Daily revenue: 486.00
+Daily protocol revenue: 486.00
+Daily supply side revenue: 36.47 k
+End timestamp: 1797465599 (2026-12-16T23:59:59.000Z)
+
+
+
+
+FEES BREAKDOWN 👇
+
+label                      | Daily fees | Daily supply side revenue | Daily revenue
+---                        | ---        | ---                       | ---          
+Assets Yields              | 36954      |                           |              
+Assets Yields To Suppliers |            | 36467                     |              
+Performance Fees           |            |                           | 486          
+
+
+
