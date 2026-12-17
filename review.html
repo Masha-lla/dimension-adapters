@@ -1,0 +1,37 @@
+<meta charset="utf-8"><style>body{font:16px Inter,Arial,sans-serif;background:#111827;color:#e8eef8;padding:32px;max-width:1100px}h1{font-size:28px}p{line-height:1.6}pre{white-space:pre-wrap;background:#1e293b;padding:18px;border-radius:8px;font-size:14px}li{line-height:1.7}</style><h1>DefiLlama #12107 · validation follow-up</h1><p>17 December 2026 · CodeRabbit approved · no requested code changes</p><p>Production adapter and SDK Balances retested with simulated vault yields and RPC failures over the same 16 December UTC window.</p><pre>{
+  &quot;phase&quot;: &quot;after&quot;,
+  &quot;window&quot;: &quot;2026-12-16 UTC&quot;,
+  &quot;unit&quot;: &quot;fixture underlying token base units&quot;,
+  &quot;results&quot;: [
+    {
+      &quot;case&quot;: &quot;two healthy vaults&quot;,
+      &quot;result&quot;: {
+        &quot;dailyFees&quot;: 200,
+        &quot;dailyRevenue&quot;: 20.000000000000007,
+        &quot;dailySupplySideRevenue&quot;: 180
+      }
+    },
+    {
+      &quot;case&quot;: &quot;1 failed vault(s)&quot;,
+      &quot;outcome&quot;: &quot;error propagated, no result returned&quot;
+    },
+    {
+      &quot;case&quot;: &quot;2 failed vault(s)&quot;,
+      &quot;outcome&quot;: &quot;error propagated, no result returned&quot;
+    },
+    {
+      &quot;case&quot;: &quot;successful retry&quot;,
+      &quot;result&quot;: {
+        &quot;dailyFees&quot;: 200,
+        &quot;dailyRevenue&quot;: 20.000000000000007,
+        &quot;dailySupplySideRevenue&quot;: 180
+      }
+    },
+    {
+      &quot;case&quot;: &quot;vaults from other chains excluded&quot;,
+      &quot;outcome&quot;: &quot;PASS&quot;
+    }
+  ]
+}
+Production adapter and SDK Balances. Vault metadata, RPC yields, and failures are simulated.
+</pre><p>Both TypeScript checks passed. GitHub adapter tests and type checks require maintainer approval.</p>
