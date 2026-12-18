@@ -1,0 +1,64 @@
+{
+  "window": "2026-12-17 00:00–01:00 UTC",
+  "phase": "before",
+  "results": [
+    {
+      "case": "healthy price",
+      "result": {
+        "dailyFees": 30,
+        "dailyRevenue": 20,
+        "dailyHoldersRevenue": 20,
+        "dailySupplySideRevenue": 10
+      }
+    },
+    {
+      "case": "rejected",
+      "result": {
+        "dailyFees": 0,
+        "dailyRevenue": 0,
+        "dailyHoldersRevenue": 0,
+        "dailySupplySideRevenue": 0
+      }
+    },
+    {
+      "case": "missing",
+      "result": {
+        "dailyFees": 0,
+        "dailyRevenue": 0,
+        "dailyHoldersRevenue": 0,
+        "dailySupplySideRevenue": 0
+      }
+    },
+    {
+      "case": "zero",
+      "result": {
+        "dailyFees": 0,
+        "dailyRevenue": 0,
+        "dailyHoldersRevenue": 0,
+        "dailySupplySideRevenue": 0
+      }
+    },
+    {
+      "case": "invalid",
+      "error": "Invalid balance: NaN - coingecko:tether"
+    },
+    {
+      "case": "inactive folio and unavailable price",
+      "result": "zero fees preserved"
+    },
+    {
+      "case": "zero-valued fee events and unavailable price",
+      "result": "zero fees preserved"
+    },
+    {
+      "case": "successful retry",
+      "result": {
+        "dailyFees": 30,
+        "dailyRevenue": 20,
+        "dailyHoldersRevenue": 20,
+        "dailySupplySideRevenue": 10
+      }
+    }
+  ]
+}
+Production adapter and SDK Balances with simulated fee events and price API responses. Historical production impact is unmeasured.
